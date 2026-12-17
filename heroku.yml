@@ -1,7 +1,9 @@
 build:
   docker:
     web: Dockerfile
-    worker: Dockerfile
+release:
+  image: web
+  command:
+    - ./bin/run-migrate.sh
 run:
   web: ./bin/start.sh
-  worker: ./bin/start.sh

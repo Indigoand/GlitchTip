@@ -1,1 +1,1 @@
-FROM glitchtip/glitchtip:6
+FROM glitchtip/glitchtip:7
